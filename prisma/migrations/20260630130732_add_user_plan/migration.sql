@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "user" ADD COLUMN     "plan" TEXT NOT NULL DEFAULT 'FREE',
+ADD COLUMN     "reviewCount" INTEGER NOT NULL DEFAULT 0;
