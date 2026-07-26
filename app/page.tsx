@@ -681,7 +681,7 @@ export default function LandingPage() {
               </h4>
               <ul className="space-y-2">
                 <li>
-                  <a href="https://github.com/Ayushrai0/reviewXcodee/wiki" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
+                  <a href="/docs" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
                     Documentation
                   </a>
                 </li>
@@ -691,7 +691,7 @@ export default function LandingPage() {
                   </a>
                 </li>
                 <li>
-                  <a href="mailto:support@reviewxcode.app" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
+                  <a href="/support" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
                     Support
                   </a>
                 </li>
